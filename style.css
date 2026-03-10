@@ -1,0 +1,187 @@
+nav { 
+fundal: #333; 
+pa15px ; aliniere- text centru ; poziție: fixat ; sus: 0 ; index z: 1000 ; }
+
+
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+
+.dark {
+     background-color: #121212;
+     color: white;
+}
+
+.dark .container{
+background:#2c2c2c;
+color:white;
+}
+
+.dark h1,
+.dark h2,
+.dark p,
+.dark li{
+color:white;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+}
+
+.dark .container{
+background:#1e1e1e;
+color;white;
+}
+
+h1 {
+    color: blue;
+}
+
+h2 {
+    color: green;
+}
+
+p {
+    font-size: 18px;
+}
+
+button {
+    background-color: green;
+    color:white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: darkgreen;
+}
+
+.cards{
+display:flex;
+gap:20px;
+margin-top: 20px;
+}
+
+.card{
+background: #ffffff;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+flex:1;
+transition:0.3s;
+}
+
+.dark .card{
+background: #2c2c2c;
+color:white;
+}
+
+.dark h3{
+color:white;
+}
+
+.dark p{
+color:white;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.hero {
+background: linear-gradient(135deg,#4facfe,#00f2fe);
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+color:white;
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero p{
+color:white;
+font-size:20px;
+margin-bottom:20px;
+}
+
+@media (max-width:768px) {
+
+.cards{
+flex-direction:column;
+}
+
+.hero h1{
+font-size:28px;
+}
+
+}
+
+.dark .container{
+background-color: #1e1e1e;
+color: white;
+}
+
+.dark .card h3,
+.dark .card p{
+color:white;
+}
+
+. despre { 
+lățime-max: 800 px ; 
+margin: 80 px auto ; display: flex ; align-items: center ; gap : 30px ; background:#1e1e1e; padding: 40 px ; border-radius: 12 px ; } 
+
+. pozaProfil { 
+lățime: 140 px ; 
+înălțime : 140px ; raza bordurii: 50 % ; potrivire-object: cover ; }
+
+
+.despre h2{
+font-size:32px;
+margin-bottom:20px;
+}
+
+.despre p{
+font-size:18px;
+line-height:1.8;
+margin-bottom:10px;
+}
+
+.container{
+padding:40px 20px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+margin-top:40px;
+background:#222;
+color:white;
+}
+
+. pozaProfil { 
+lățime: 120 px ; 
+înălțime : 120px ; raza bordurii: 50 % ; potrivire-object: cover ; margin-bottom: 20 px ; }
+
