@@ -2,7 +2,9 @@ nav {
 fundal: #333; 
 pa15px ; aliniere- text centru ; poziție: fixat ; sus: 0 ; index z: 1000 ; }
 
-
+html{
+scroll-behavior:smooth;
+}
 
 nav a{
 color:white;
@@ -15,10 +17,8 @@ nav a:hover{
 text-decoration:underline;
 }
 
-body {
-    font-family: Arial;
-    background-color: #f2f2f2;
-    margin: 0;
+body{
+font-family:'Poppins', sans-serif;
 }
 
 .dark {
